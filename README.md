@@ -1,12 +1,12 @@
 ![logo](images/cover.png)
 <img align="left" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;"><img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;">
 
-<h1 align="center">Hi 👋, I'm Yara Eldidi</h1>
+<h1 align="center">Hi, I'm Yara Eldidi</h1>
 <h3 align="center">Data Analyst with an Electronics and Communications Engineering background, from Egypt</h3>
 <p align="center">I enjoy turning raw data 📊 into clear insights that help people make better decisions.
-I build interactive dashboards and reports that make trends, performance and opportunities easy to see 🔍.</p>
+I build interactive dashboards and reports that make trends, performance and opportunities easy to see.</p>
 
-<img align="right" alt="Coding" width="400" src="images/0_sXYHTGwG8Qqof6ck.gif">
+<img align="right" alt="Coding" width="400" src="images/dataAnalysis.gif">
 
 
 - 🔭 I’m currently open to new opportunities in **Data Analysis**
