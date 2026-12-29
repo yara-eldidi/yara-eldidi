@@ -2,9 +2,9 @@
 <img align="left" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;"><img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;">
 
 <h1 align="center">Hi 👋, I'm Yara Eldidi</h1>
-<h3 align="center">A passionate Electronics and Communications Engineer & Front-End Developer from Egypt</h3>
-<p align="center">I’m fascinated by how technology 🌐 makes our lives easier and more creative.
-I also love exploring new technologies 💻, especially in web development, and leveraging them to create impactful, user-friendly projects 🛠️.</p>
+<h3 align="center">Data Analyst with an Electronics and Communications Engineering background, from Egypt</h3>
+<p align="center">I enjoy turning raw data 📊 into clear insights that help people make better decisions.
+I build interactive dashboards and reports that make trends, performance and opportunities easy to see 🔍.</p>
 
 <div align="center">
   <!-- Frontend -->
@@ -32,50 +32,38 @@ I also love exploring new technologies 💻, especially in web development, and 
 <img align="right" alt="Coding" width="400" src="images/0_sXYHTGwG8Qqof6ck.gif">
 
 
-- 🔭 I’m currently open to new opportunities in Front-End Development
+- 🔭 I’m currently open to new opportunities in **Data Analysis**
 
-- 🌱 I’m currently learning **React, TypeScript, and Docker**
+- 🌱 I’m currently learning **SQL, Power BI, and Python**
 
-- 👩‍💻 Some of my projects are available here on my GitHub
+- 👩‍💻 Some of my dashboards are available here on my GitHub
 
-- 💬 Ask me about **HTML, CSS, JavaScript, and React**
+- 💬 Ask me about **Excel, PivotTables, data cleaning, and KPI reporting**
 
 - 📫 How to reach me **yaraessameldindd@gmail.com**
 
-- ⚡ fact: I enjoy exploring new tech tools and turning ideas into real projects ✨
+- ⚡ Fact: I enjoy finding the story behind the numbers ✨
 
 <br>
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/yara-eldidi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yara linkedin" height="30" width="40" /></a>
-</p>
-<p align="left">
-  <a href="mailto:yaraessameldindd@gmail.com" target="blank">
-    <img align="center" 
-         src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" 
-         alt="yara gmail" height="30" width="40" />
-  </a>
+  <a href="https://www.linkedin.com/in/yara-eldidi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yara linkedin" height="30" width="40" /></a>
+  <a href="mailto:yaraessameldindd@gmail.com"><img align="center" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="yara gmail" height="30" width="40" /></a>
 </p>
 
 <br>
-
-<!-- <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> -->
 
 <h3 align="left">Languages and Tools:</h3>
 
-- Frontend  
+- **Data Analysis:** Excel, PivotTables, data cleaning, trend analysis, KPI reporting
+
+- Web  
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js" />
   </a>
 </p>
-
-<!-- - Database  
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql" />
-  </a>
-</p> -->
 
 - Tools  
 <p align="left">
@@ -84,19 +72,9 @@ I also love exploring new technologies 💻, especially in web development, and 
   </a>
 </p>
 
-<br/>
+<br>
 
-
-<!-- <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> -->
-<!-- <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> -->
-
-<!-- <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> -->
-
-<!-- <h3 align="left">Activity:</h3>
-
-![Supuna97's Graph](https://github-readme-activity-graph.vercel.app/graph?username=supuna97&custom_title=Supun's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
-<br><br>
-
+<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you!</b> :)</em>
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"> -->
 
 <br><br>
